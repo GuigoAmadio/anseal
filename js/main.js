@@ -540,6 +540,31 @@
     if (orderBox) new ResizeObserver(fitPasso).observe(orderBox);
   }
 
+  if (!reduced) {
+    const reveal = (nodes) => nodes.forEach((el) => el.classList.add("is-in"));
+    const heroBits = document.querySelectorAll(".hero-logo, .hero-nav, .hero h1, .hero-note, .hero-actions");
+    requestAnimationFrame(() => requestAnimationFrame(() => reveal(heroBits)));
+
+    document.querySelectorAll(".site-foot-col").forEach((col, i) => {
+      col.style.setProperty("--d", `${0.12 + i * 0.1}s`);
+    });
+    document.querySelectorAll(".about li").forEach((li, i) => {
+      li.style.setProperty("--d", `${i * 0.1}s`);
+    });
+
+    const watched = document.querySelectorAll(
+      ".about h2, .about .kicker, .about header p, .about li, .routes .block-head h2, .routes .block-head p, .passo-trilho, .passos-list > li:not(.passo-trilho), .order-head h2, .quote-card, .plain-head h2, .plain-head p, .verdict article, .visit .kicker, .visit h2, .visit-line, .visit-phones, .map, .site-foot-brand, .site-foot-col, .site-foot-end"
+    );
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add("is-in");
+        io.unobserve(entry.target);
+      });
+    }, { threshold: 0.18, rootMargin: "0px 0px -8% 0px" });
+    watched.forEach((el) => io.observe(el));
+  }
+
   document.querySelector("[data-reset]")?.addEventListener("click", () => {
     if (success) success.hidden = true;
     if (form) {
