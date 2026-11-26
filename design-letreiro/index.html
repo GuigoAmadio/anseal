@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Anseal Selos Mecânicos, em Sumaré. Fabricação e recuperação de selos mecânicos, manutenção de bombas, uniões rotativas, redutores e equipamentos auxiliares.">
+  <title>Anseal Selos Mecânicos | Sumaré</title>
+  <meta name="theme-color" content="#12261c">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect fill='%2312261c' width='32' height='32'/%3E%3Cpath fill='%23f4efe6' d='M16 4 28 28H4z'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=30">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+  <header class="mast" data-header>
+    <a class="logo" href="#topo" aria-label="Anseal, início">
+      <svg viewBox="0 0 36 36" aria-hidden="true"><path fill="#12261c" d="M18 2 34 32H2z"/></svg>
+      <span>Anseal</span>
+    </a>
+    <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false">
+      <span class="sr-only">Abrir menu</span>
+      <i></i><i></i>
+    </button>
+    <nav class="nav" data-nav aria-label="Seções">
+      <a href="#contato" data-spy>Orçamento</a>
+      <a href="#servicos" data-spy>Serviços</a>
+      <a href="#selo" data-spy>O selo</a>
+    </nav>
+    <a class="mast-phone" href="tel:+551922192637">(19) 2219-2637</a>
+    <span class="progress" data-progress aria-hidden="true"></span>
+  </header>
+
+  <div class="sign-wrap">
+    <div class="sign">
+      <div>
+        <p class="sign-name">Anseal</p>
+        <p class="sign-line">Selos mecânicos · Sumaré</p>
+      </div>
+      <div class="sign-side">
+        <a href="tel:+551922192637">(19) 2219-2637</a>
+        <a href="tel:+5519997458987">(19) 99745-8987</a>
+        <a href="tel:+5519992371322">(19) 99237-1322</a>
+        <address>Rua João de Couto Neto, 865<br>Jd. Nova Terra · Sumaré</address>
+      </div>
+    </div>
+  </div>
+
+  <main id="topo">
+    <section class="quote wrap" id="contato" aria-labelledby="contato-title">
+      <div class="sheet hero">
+        <div>
+          <p class="kicker">A oficina</p>
+          <h1 id="contato-title">Fabricamos e recuperamos o selo que veda a bomba.</h1>
+          <p class="lede">O selo mecânico impede o líquido de vazar onde o eixo gira e sai da bomba. A oficina também faz manutenção de bombas, uniões rotativas, redutores e equipamentos auxiliares.</p>
+          <div class="quote-cta">
+            <button class="btn" type="button" data-open-quote aria-expanded="false" aria-controls="orcamento-painel">Pedir orçamento</button>
+          </div>
+        </div>
+        <aside class="bring">
+          <h3>O que agiliza o pedido</h3>
+          <ol>
+            <li><b>1</b><span>A peça, um desenho ou as medidas do alojamento.</span></li>
+            <li><b>2</b><span>O diâmetro do eixo, se você souber.</span></li>
+            <li><b>3</b><span>O fluido e se a peça está vazando.</span></li>
+          </ol>
+        </aside>
+      </div>
+
+      <div class="quote-panel" id="orcamento-painel">
+        <div class="quote-card">
+          <form class="form" id="orcamento" novalidate>
+            <h2>Orçamento</h2>
+            <p class="form-note">O texto já sai completo para o WhatsApp do <strong>(19) 99745-8987</strong>. Se esse não for o número da oficina, avise para trocar.</p>
+            <p class="form-group">Seu contato</p>
+            <label>
+              <span>Nome</span>
+              <input name="nome" type="text" autocomplete="name" required maxlength="80" placeholder="Seu nome">
+              <small data-error-for="nome"></small>
+            </label>
+            <label>
+              <span>Telefone</span>
+              <input name="telefone" type="tel" autocomplete="tel" required inputmode="tel" placeholder="(19) 99999-9999">
+              <small data-error-for="telefone"></small>
+            </label>
+            <label>
+              <span>E-mail <i>opcional</i></span>
+              <input name="email" type="email" autocomplete="email" maxlength="120" placeholder="se tiver">
+              <small data-error-for="email"></small>
+            </label>
+            <label>
+              <span>Serviço</span>
+              <select name="servico" id="servico" required>
+                <option value="">Selecione</option>
+                <option value="fabricacao">Fabricação de selos</option>
+                <option value="recuperacao">Recuperação de selos</option>
+                <option value="bombas">Manutenção de bombas</option>
+                <option value="unioes">Uniões rotativas</option>
+                <option value="redutores">Redutores</option>
+                <option value="auxiliares">Equipamentos auxiliares</option>
+                <option value="orientacao">Ainda não sei</option>
+              </select>
+              <small data-error-for="servico"></small>
+            </label>
+            <p class="form-group">A peça</p>
+            <label class="form-wide">
+              <span>Equipamento ou modelo da bomba</span>
+              <input name="equipamento" type="text" required maxlength="120" placeholder="Ex.: bomba KSB, ou escreva não sei">
+              <small data-error-for="equipamento"></small>
+            </label>
+            <label>
+              <span>Diâmetro do eixo <i>opcional</i></span>
+              <input name="eixo" type="text" maxlength="40" placeholder="Ex.: 35 mm">
+              <small data-error-for="eixo"></small>
+            </label>
+            <label>
+              <span>Quantidade <i>opcional</i></span>
+              <input name="quantidade" type="number" min="1" inputmode="numeric" placeholder="1">
+              <small data-error-for="quantidade"></small>
+            </label>
+            <label>
+              <span>Fluido <i>opcional</i></span>
+              <select name="fluido">
+                <option value="">Selecione</option>
+                <option value="agua">Água</option>
+                <option value="oleo">Óleo</option>
+                <option value="quimico">Produto químico</option>
+                <option value="outro">Outro</option>
+                <option value="nao-sei">Não sei</option>
+              </select>
+              <small data-error-for="fluido"></small>
+            </label>
+            <label>
+              <span>O que a peça apresenta</span>
+              <select name="sintoma" required>
+                <option value="">Selecione</option>
+                <option value="vaza">Está vazando</option>
+                <option value="desgaste">Faces gastas</option>
+                <option value="quebra">Peça quebrada ou incompleta</option>
+                <option value="preventivo">Manutenção preventiva</option>
+                <option value="nao-sei">Ainda não sei</option>
+              </select>
+              <small data-error-for="sintoma"></small>
+            </label>
+            <label class="form-wide">
+              <span>O que você tem em mãos <i>opcional</i></span>
+              <select name="referencia">
+                <option value="">Selecione</option>
+                <option value="peca">Tenho a peça</option>
+                <option value="desenho">Tenho desenho</option>
+                <option value="medidas">Só tenho medidas</option>
+                <option value="nao">Ainda não tenho</option>
+              </select>
+              <small data-error-for="referencia"></small>
+            </label>
+            <label class="form-wide">
+              <span>Observação <i>opcional</i></span>
+              <textarea name="mensagem" rows="3" maxlength="500" placeholder="Algo que a oficina precise saber além dos campos acima."></textarea>
+              <small data-error-for="mensagem"></small>
+            </label>
+            <div class="form-actions">
+              <button class="btn" type="submit">Enviar pelo WhatsApp</button>
+              <button class="text-btn" type="reset" data-reset>Limpar</button>
+              <button class="text-btn" type="button" data-close-quote>Fechar</button>
+            </div>
+            <p class="form-status" data-form-status role="status"></p>
+          </form>
+          <div class="sent" data-success hidden>
+            <h2>Mensagem pronta.</h2>
+            <p>O WhatsApp deve ter aberto com o texto. Se o navegador bloqueou a janela, use o link abaixo.</p>
+            <a class="btn" data-wa-fallback href="https://wa.me/5519997458987" target="_blank" rel="noopener noreferrer">Abrir WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band wrap" id="servicos" aria-labelledby="servicos-title">
+      <header class="band-head">
+        <h2 id="servicos-title">O que a oficina faz</h2>
+        <p>O selo se recupera, se ainda serve, ou se fabrica de novo. O que gira com ele também passa pela oficina.</p>
+      </header>
+      <div class="ledger">
+        <article class="job">
+          <b>01</b>
+          <div>
+            <strong>Recuperar</strong>
+            <p>As faces ainda aceitam trabalho. A vedação volta sem trocar o conjunto inteiro.</p>
+            <ol class="steps">
+              <li><span>1</span>Leitura do desgaste e do alojamento.</li>
+              <li><span>2</span>Lapidação ou troca das faces, se for preciso.</li>
+              <li><span>3</span>Vedações secundárias, molas e parafusos.</li>
+              <li><span>4</span>Peça nova só no que não tem conserto.</li>
+            </ol>
+          </div>
+          <a class="job-go" href="#contato" data-service="recuperacao">Orçar</a>
+        </article>
+        <article class="job">
+          <b>02</b>
+          <div>
+            <strong>Fabricar</strong>
+            <p>A recuperação não basta. O selo é feito de novo a partir do que a bomba usa.</p>
+            <ol class="steps">
+              <li><span>1</span>Amostra, desenho ou medidas do alojamento.</li>
+              <li><span>2</span>Diâmetro de eixo, furo e furação da flange.</li>
+              <li><span>3</span>Faces, elastômeros e molas definidos no conjunto.</li>
+              <li><span>4</span>Peça pronta para montar de volta.</li>
+            </ol>
+          </div>
+          <a class="job-go" href="#contato" data-service="fabricacao">Orçar</a>
+        </article>
+        <a class="job" href="#contato" data-service="bombas">
+          <b>03</b>
+          <div>
+            <strong>Manutenção de bombas</strong>
+            <p>O selo é avaliado no lugar em que trabalha e a vedação volta alinhada no eixo.</p>
+          </div>
+          <span class="job-go">Orçar</span>
+        </a>
+        <a class="job" href="#contato" data-service="unioes">
+          <b>04</b>
+          <div>
+            <strong>Uniões rotativas</strong>
+            <p>O fluido passa da parte parada para a que gira, sem abrir vazamento.</p>
+          </div>
+          <span class="job-go">Orçar</span>
+        </a>
+        <a class="job" href="#contato" data-service="redutores">
+          <b>05</b>
+          <div>
+            <strong>Redutores</strong>
+            <p>Manutenção do conjunto que reduz a rotação antes do equipamento.</p>
+          </div>
+          <span class="job-go">Orçar</span>
+        </a>
+        <a class="job" href="#contato" data-service="auxiliares">
+          <b>06</b>
+          <div>
+            <strong>Equipamentos auxiliares</strong>
+            <p>Refrigeração, plano de selagem e os suportes que trabalham com o selo.</p>
+          </div>
+          <span class="job-go">Orçar</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="band wrap" id="selo" aria-labelledby="selo-title">
+      <header class="band-head">
+        <h2 id="selo-title">O que segura o fluido</h2>
+        <p>O líquido quer sair pelo vão entre o eixo e a carcaça. O selo fecha esse vão com duas faces encostadas: uma gira, a outra fica parada.</p>
+      </header>
+      <div class="seal-layout">
+        <div>
+          <p class="layer-copy" data-hub-index>Gira com o eixo. O contato com a face parada é o que segura o fluido.</p>
+          <div class="layers" data-layers role="group" aria-label="Partes do selo">
+            <button class="layer-btn ring" type="button" data-layer="gland" data-id="gland">
+              <b>01</b><span>Sobreposta</span>
+              <em>A tampa que prende o conjunto no alojamento da bomba.</em>
+            </button>
+            <button class="layer-btn ring" type="button" data-layer="springs" data-id="springs">
+              <b>02</b><span>Mola</span>
+              <em>Empurra a face rotativa contra a estacionária enquanto o eixo gira.</em>
+            </button>
+            <button class="layer-btn ring" type="button" data-layer="rotary" data-id="rotary">
+              <b>03</b><span>Face rotativa</span>
+              <em>Gira com o eixo. O contato com a face parada é o que segura o fluido.</em>
+            </button>
+            <button class="layer-btn ring" type="button" data-layer="stationary" data-id="stationary">
+              <b>04</b><span>Face estacionária</span>
+              <em>Fica parada na sobreposta. As duas faces formam a vedação principal.</em>
+            </button>
+            <button class="layer-btn ring" type="button" data-layer="shaft" data-id="shaft">
+              <b>05</b><span>Eixo</span>
+              <em>Onde o selo é montado. O diâmetro do eixo define a peça.</em>
+            </button>
+          </div>
+        </div>
+        <figure class="seal-cut">
+          <svg viewBox="0 0 780 420" role="img" aria-label="Corte lateral de um selo mecânico de mola única montado no eixo">
+            <defs>
+              <linearGradient id="steel" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0" stop-color="#f4f6f7"/>
+                <stop offset="0.42" stop-color="#c5cbcf"/>
+                <stop offset="1" stop-color="#8e959b"/>
+              </linearGradient>
+            </defs>
+            <rect x="28" y="40" width="724" height="332" rx="20" fill="#f6f1e6" stroke="#1c1712" stroke-width="2.5"/>
+            <text x="46" y="68" fill="#5e574c" font-size="14" font-family="Source Sans 3, sans-serif">líquido da bomba</text>
+            <text x="600" y="68" fill="#5e574c" font-size="14" font-family="Source Sans 3, sans-serif">lado de fora</text>
+            <g class="ring" data-id="gland">
+              <path d="M52 78h150v34h-36v76H52z" fill="#d9d3c8" stroke="#1c1712" stroke-width="2.5"/>
+              <path d="M52 308h150v-34h-36v-76H52z" fill="#d9d3c8" stroke="#1c1712" stroke-width="2.5"/>
+              <circle cx="92" cy="104" r="11" fill="#f6f1e6" stroke="#1c1712" stroke-width="2.5"/>
+              <path d="M86 104h12M92 98v12" stroke="#1c1712" stroke-width="2"/>
+              <circle cx="92" cy="292" r="11" fill="#f6f1e6" stroke="#1c1712" stroke-width="2.5"/>
+              <path d="M86 292h12M92 286v12" stroke="#1c1712" stroke-width="2"/>
+              <text x="64" y="168" fill="#1c1712" font-size="13" font-family="Source Sans 3, sans-serif">tampa</text>
+            </g>
+            <g class="ring" data-id="stationary">
+              <path d="M148 118h46c8 0 14 10 14 22v48H168v-8h-20z" fill="#2a2a2a"/>
+              <path d="M148 278h46c8 0 14-10 14-22v-48H168v8h-20z" fill="#2a2a2a"/>
+              <path d="M156 132h8v44h-8zM170 126h7v56h-7z" fill="#141414"/>
+              <path d="M156 264h8v-44h-8zM170 270h7v-56h-7z" fill="#141414"/>
+              <rect x="196" y="114" width="38" height="74" fill="#f7f4ee" stroke="#c9c2b6" stroke-width="1.5"/>
+              <rect x="196" y="208" width="38" height="74" fill="#f7f4ee" stroke="#c9c2b6" stroke-width="1.5"/>
+              <rect x="230" y="114" width="4" height="74" fill="#fff"/>
+              <rect x="230" y="208" width="4" height="74" fill="#fff"/>
+              <text x="198" y="90" fill="#1c1712" font-size="13" font-family="Source Sans 3, sans-serif">parada</text>
+            </g>
+            <g class="ring" data-id="rotary">
+              <rect x="236" y="116" width="16" height="72" fill="#1a1a1a"/>
+              <rect x="236" y="208" width="16" height="72" fill="#1a1a1a"/>
+              <path d="M252 102h78v26h42v60H252z" fill="url(#steel)" stroke="#5e666c" stroke-width="1.5"/>
+              <path d="M252 294h78v-26h42v-60H252z" fill="url(#steel)" stroke="#5e666c" stroke-width="1.5"/>
+              <path d="M262 102v86M262 294v-86" stroke="#f7f8f8" stroke-width="3"/>
+              <circle cx="300" cy="132" r="6" fill="none" stroke="#3a3a3a" stroke-width="3"/>
+              <circle cx="300" cy="264" r="6" fill="none" stroke="#3a3a3a" stroke-width="3"/>
+              <text x="300" y="96" fill="#1c1712" font-size="13" font-family="Source Sans 3, sans-serif">gira</text>
+            </g>
+            <g class="ring" data-id="springs">
+              <path d="M378 172 A 20 42 0 0 1 418 172 A 20 42 0 0 1 458 172 A 20 42 0 0 1 498 172 A 20 42 0 0 1 538 172 A 20 42 0 0 1 578 172" fill="none" stroke="#8e969c" stroke-width="10" stroke-linecap="round"/>
+              <path d="M378 204 A 20 42 0 0 0 418 204 A 20 42 0 0 0 458 204 A 20 42 0 0 0 498 204 A 20 42 0 0 0 538 204 A 20 42 0 0 0 578 204" fill="none" stroke="#8e969c" stroke-width="10" stroke-linecap="round"/>
+              <text x="448" y="96" fill="#1c1712" font-size="13" font-family="Source Sans 3, sans-serif">mola</text>
+            </g>
+            <g class="ring" data-id="shaft">
+              <rect x="16" y="182" width="730" height="32" rx="7" fill="#7a5c3a"/>
+              <path d="M48 198h40" stroke="#f4efe6" stroke-width="2"/>
+              <path d="M80 192l10 6-10 6" fill="none" stroke="#f4efe6" stroke-width="2"/>
+              <text x="108" y="203" fill="#f4efe6" font-size="14" font-family="Source Sans 3, sans-serif">eixo</text>
+            </g>
+          </svg>
+          <figcaption>Corte do selo montado no eixo. A parte escolhida fica em destaque.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="band wrap" id="processo" aria-labelledby="processo-title">
+      <header class="band-head">
+        <h2 id="processo-title">Da chegada à devolução</h2>
+        <p>Quatro passos, da peça que chega até a que volta para a bomba.</p>
+      </header>
+      <ol class="tickets">
+        <li>
+          <b>01</b>
+          <strong>Receber</strong>
+          <p>A peça chega com o relato do vazamento.</p>
+        </li>
+        <li>
+          <b>02</b>
+          <strong>Avaliar</strong>
+          <p>Medida, desgaste e o que ainda serve.</p>
+        </li>
+        <li>
+          <b>03</b>
+          <strong>Executar</strong>
+          <p>Recuperação ou fabricação, conforme o caso.</p>
+        </li>
+        <li>
+          <b>04</b>
+          <strong>Devolver</strong>
+          <p>Peça pronta e o que foi feito, por escrito.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="band wrap">
+      <div class="place">
+        <div class="place-copy">
+          <p class="kicker">Onde estamos</p>
+          <h2>A oficina em Sumaré</h2>
+          <address>
+            Rua João de Couto Neto, 865<br>
+            Jd. Nova Terra (Nova Veneza)<br>
+            Sumaré — CEP 13179-054
+          </address>
+          <p class="place-label">Telefones</p>
+          <ul class="place-phones">
+            <li><a href="tel:+551922192637">(19) 2219-2637</a></li>
+            <li><a href="tel:+5519997458987">(19) 99745-8987</a></li>
+            <li><a href="tel:+5519992371322">(19) 99237-1322</a></li>
+          </ul>
+          <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Rua+João+de+Couto+Neto,+865,+Sumaré+SP+13179-054" target="_blank" rel="noopener noreferrer">Como chegar</a>
+        </div>
+        <div class="map-card">
+          <iframe title="Mapa da oficina na Rua João de Couto Neto, 865, Sumaré" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Rua%20João%20de%20Couto%20Neto%2C%20865%2C%20Sumaré&z=16&output=embed"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="colophon">
+    <strong>Anseal</strong>
+    <a href="design-atual/">Ver o layout anterior</a>
+    <span>© <span data-year>2026</span></span>
+  </footer>
+
+  <a class="wa" href="https://wa.me/5519997458987" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+  <script src="js/main.js?v=30"></script>
+</body>
+</html>
