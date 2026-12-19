@@ -548,12 +548,12 @@
     document.querySelectorAll(".site-foot-col").forEach((col, i) => {
       col.style.setProperty("--d", `${0.12 + i * 0.1}s`);
     });
-    document.querySelectorAll(".about li").forEach((li, i) => {
+    document.querySelectorAll(".about-facts > li").forEach((li, i) => {
       li.style.setProperty("--d", `${i * 0.1}s`);
     });
 
     const watched = document.querySelectorAll(
-      ".about h2, .about .kicker, .about header p, .about li, .routes .block-head h2, .routes .block-head p, .passo-trilho, .passos-list > li:not(.passo-trilho), .order-head h2, .quote-card, .plain-head h2, .plain-head p, .verdict article, .visit .kicker, .visit h2, .visit-line, .visit-phones, .map, .site-foot-brand, .site-foot-col, .site-foot-end"
+      ".about h2, .about .kicker, .about header p, .about-years, .about-story, .about-place, .about-map, .about-facts > li, .routes .block-head h2, .routes .block-head p, .passo-trilho, .passos-list > li:not(.passo-trilho), .order-head h2, .quote-card, .plain-head h2, .plain-head p, .verdict article, .visit .kicker, .visit h2, .visit-line, .visit-phones, .map, .site-foot-brand, .site-foot-col, .site-foot-end"
     );
     const io = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
@@ -564,6 +564,216 @@
     }, { threshold: 0.18, rootMargin: "0px 0px -8% 0px" });
     watched.forEach((el) => io.observe(el));
   }
+
+  const serviceForm = document.querySelector("#pedido-servico-form");
+  const serviceSheet = document.querySelector("#pedido-servico");
+  const serviceTitle = document.querySelector("[data-service-title]");
+  const serviceLead = document.querySelector("[data-service-lead]");
+  const serviceStatus = document.querySelector("[data-service-status]");
+  const serviceSuccess = document.querySelector("[data-service-success]");
+  const serviceFallback = document.querySelector("[data-service-fallback]");
+  const serviceCopy = {
+    selos: {
+      title: "Fabricação e reparação de selos",
+      lead: "Marca da bomba, eixo e o que a peça apresenta já bastam para o primeiro retorno. Medida, fluido e pressão deixam o orçamento mais certo."
+    },
+    reatores: {
+      title: "Reatores",
+      lead: "No reator o selo trabalha no agitador. Posição do eixo, rotação, produto e se há vácuo mudam o serviço."
+    },
+    bombas: {
+      title: "Reformas em bomba",
+      lead: "Diga a marca e o que a bomba está fazendo. Se ela pode sair da planta, a oficina vê o conjunto inteiro."
+    },
+    unioes: {
+      title: "Reforma em uniões",
+      lead: "A união leva fluido para a parte que gira. Fluido, pressão, temperatura e rotação definem a reforma."
+    },
+    termossifao: {
+      title: "Fabricação de termossifão",
+      lead: "O vaso fica acima do selo e o fluido circula sozinho. Plano, volume, pressão e temperatura orientam a fabricação."
+    }
+  };
+  const optionText = (select) => select?.selectedOptions[0]?.textContent.trim() || "";
+  let openService = "";
+
+  const fieldGroup = () => serviceForm?.querySelector(`[data-fields="${openService}"]`);
+  const field = (name) => fieldGroup()?.querySelector(`[name="${name}"]`);
+
+  const setServiceError = (name, message) => {
+    const scope = name === "nome" || name === "telefone" || name === "email" ? serviceForm : fieldGroup();
+    const input = scope?.querySelector(`[name="${name}"]`);
+    const slot = scope?.querySelector(`[data-error-for="${name}"]`);
+    if (input) input.setAttribute("aria-invalid", message ? "true" : "false");
+    if (slot) slot.textContent = message;
+    return !message;
+  };
+
+  const placeServiceSheet = (key) => {
+    const button = document.querySelector(`[data-pick="${key}"]`);
+    if (button && serviceSheet) button.after(serviceSheet);
+  };
+
+  let sheetAnim = 0;
+  const openSheet = () => {
+    if (!serviceSheet) return;
+    const token = ++sheetAnim;
+    const alreadyOpen = !serviceSheet.hidden && serviceSheet.classList.contains("is-open");
+    serviceSheet.hidden = false;
+    serviceSheet.classList.remove("is-closing");
+    if (alreadyOpen || reduced) {
+      serviceSheet.classList.add("is-open");
+      return;
+    }
+    serviceSheet.classList.remove("is-open");
+    requestAnimationFrame(() => {
+      requestAnimationFrame(() => {
+        if (token !== sheetAnim) return;
+        serviceSheet.classList.add("is-open");
+      });
+    });
+  };
+  const showService = (key) => {
+    if (!serviceForm || !serviceSheet || !serviceCopy[key]) return;
+    openService = key;
+    placeServiceSheet(key);
+    if (serviceSuccess) serviceSuccess.hidden = true;
+    serviceForm.hidden = false;
+    if (serviceTitle) serviceTitle.textContent = serviceCopy[key].title;
+    if (serviceLead) serviceLead.textContent = serviceCopy[key].lead;
+    serviceForm.querySelectorAll("[aria-invalid]").forEach((field) => field.setAttribute("aria-invalid", "false"));
+    serviceForm.querySelectorAll("[data-error-for]").forEach((slot) => {
+      slot.textContent = "";
+    });
+    if (serviceStatus) serviceStatus.textContent = "";
+    serviceForm.querySelectorAll("[data-fields]").forEach((group) => {
+      group.hidden = group.dataset.fields !== key;
+    });
+    serviceSheet.querySelectorAll("[data-prep]").forEach((block) => {
+      block.hidden = block.dataset.prep !== key;
+    });
+    document.querySelectorAll("[data-pick]").forEach((button) => {
+      button.setAttribute("aria-pressed", button.dataset.pick === key ? "true" : "false");
+    });
+    openSheet();
+    serviceForm.nome?.focus({ preventScroll: true });
+  };
+
+  const closeService = () => {
+    document.querySelectorAll("[data-pick]").forEach((button) => button.setAttribute("aria-pressed", "false"));
+    openService = "";
+    if (!serviceSheet || serviceSheet.hidden) return;
+    const token = ++sheetAnim;
+    const finish = () => {
+      if (token !== sheetAnim) return;
+      serviceSheet.hidden = true;
+      serviceSheet.classList.remove("is-open", "is-closing");
+    };
+    if (reduced) {
+      finish();
+      return;
+    }
+    serviceSheet.classList.add("is-closing");
+    serviceSheet.classList.remove("is-open");
+    const onEnd = (event) => {
+      if (event.target !== serviceSheet || event.propertyName !== "grid-template-rows") return;
+      serviceSheet.removeEventListener("transitionend", onEnd);
+      finish();
+    };
+    serviceSheet.addEventListener("transitionend", onEnd);
+    window.setTimeout(() => {
+      serviceSheet.removeEventListener("transitionend", onEnd);
+      finish();
+    }, 520);
+  };
+
+  document.querySelectorAll("[data-pick]").forEach((button) => {
+    button.addEventListener("click", () => {
+      if (openService === button.dataset.pick) {
+        closeService();
+        return;
+      }
+      showService(button.dataset.pick);
+    });
+  });
+
+  document.querySelector("[data-close-service]")?.addEventListener("click", closeService);
+
+  serviceForm?.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const nome = serviceForm.nome.value.trim();
+    const telefone = serviceForm.telefone.value.trim();
+    const email = serviceForm.email.value.trim();
+    const digits = telefone.replace(/\D/g, "");
+    let ok = true;
+    ok = setServiceError("nome", nome.length >= 2 ? "" : "Diga como podemos chamar você.") && ok;
+    ok = setServiceError("telefone", digits.length >= 10 ? "" : "Informe um telefone com DDD.") && ok;
+    ok = setServiceError("email", !email || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) ? "" : "Esse e-mail parece incompleto.") && ok;
+
+    const equipamento = field("equipamento")?.value.trim() || "";
+    const quantidade = field("quantidade")?.value.trim() || "";
+    if (field("equipamento")) {
+      ok = setServiceError("equipamento", equipamento.length >= 2 ? "" : "Informe o modelo ou escreva que não sabe.") && ok;
+    }
+    if (field("pedido")) {
+      ok = setServiceError("pedido", field("pedido").value ? "" : "Diga se é para fabricar ou reparar.") && ok;
+    }
+    if (field("sintoma")) {
+      ok = setServiceError("sintoma", field("sintoma").value ? "" : "Diga o que está acontecendo.") && ok;
+    }
+    if (field("situacao")) {
+      ok = setServiceError("situacao", field("situacao").value ? "" : "Diga se o sistema é novo ou se já existe.") && ok;
+    }
+    if (field("quantidade")) {
+      ok = setServiceError("quantidade", !quantidade || Number(quantidade) >= 1 ? "" : "A quantidade precisa ser pelo menos 1.") && ok;
+    }
+    if (!ok) {
+      if (serviceStatus) serviceStatus.textContent = "Revise os campos marcados.";
+      serviceForm.querySelector("[aria-invalid='true']")?.focus();
+      return;
+    }
+
+    const lines = [
+      "Olá, Anseal. Quero um orçamento.",
+      `Nome: ${nome}`,
+      `Telefone: ${telefone}`,
+      email ? `E-mail: ${email}` : "",
+      `Serviço: ${serviceCopy[openService].title}`
+    ];
+    const add = (label, name, select) => {
+      const node = field(name);
+      if (!node) return;
+      const value = select ? (node.value ? optionText(node) : "") : node.value.trim();
+      if (value) lines.push(`${label}: ${value}`);
+    };
+    add("Pedido", "pedido", true);
+    add("Equipamento", "equipamento");
+    add("Situação", "situacao", true);
+    add("Diâmetro do eixo", "eixo");
+    add("Posição do eixo", "posicao", true);
+    add("Rotação", "rotacao");
+    add("Quantidade", "quantidade");
+    add("Fluido", "fluido");
+    add("Temperatura", "temperatura");
+    add("Pressão", "pressao");
+    add("Selagem atual", "selagem", true);
+    add("Onde está", "local", true);
+    add("O que apresenta", "sintoma", true);
+    add("Tenho em mãos", "referencia", true);
+    add("Plano", "plano", true);
+    add("Volume", "volume");
+    add("Material", "material", true);
+    const mensagem = serviceForm.mensagem.value.trim();
+    if (mensagem) lines.push(`Observação: ${mensagem}`);
+
+    const url = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(lines.join("\n"))}`;
+    if (serviceFallback) serviceFallback.href = url;
+    if (serviceStatus) serviceStatus.textContent = "";
+    serviceForm.hidden = true;
+    if (serviceSuccess) serviceSuccess.hidden = false;
+    const opened = window.open(url, "_blank", "noopener,noreferrer");
+    if (!opened) window.location.href = url;
+  });
 
   document.querySelector("[data-reset]")?.addEventListener("click", () => {
     if (success) success.hidden = true;

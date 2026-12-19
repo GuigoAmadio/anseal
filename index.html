@@ -16,10 +16,10 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="css/style.css?v=121" />
+    <link rel="stylesheet" href="css/style.css?v=210" />
     <script>
       document.documentElement.classList.add("js");
     </script>
@@ -33,6 +33,7 @@
           </a>
           <nav class="hero-nav" aria-label="Seções da página">
             <a href="#sobre" data-spy>Sobre nós</a>
+            <a href="#servicos" data-spy>Serviços</a>
             <a href="#routes" data-spy>A oficina</a>
             <a href="#contato" data-spy>Pedido</a>
             <a href="#visita" data-spy>Endereço</a>
@@ -45,8 +46,8 @@
             ><span class="hero-rest">selos mecânicos do mercado.</span>
           </h1>
           <p class="hero-note">
-            Se o selo ainda serve, recuperamos. Se não servir, fabricamos um
-            novo.
+            Se o selo ainda serve, recuperamos. Se não servir,<br />
+            fabricamos um novo.
           </p>
           <div class="hero-actions">
             <a
@@ -94,35 +95,562 @@
           </div>
         </div>
       </section>
+      <div class="page-wash">
+      <div class="page-wash-art" aria-hidden="true">
+        <svg class="wash-draw wash-draw-seal" viewBox="0 0 140 140"><use href="img/fundo-desenhos.svg?v=4#draw-seal"/></svg>
+        <svg class="wash-draw wash-draw-spring" viewBox="0 0 70 150"><use href="img/fundo-desenhos.svg?v=4#draw-spring"/></svg>
+        <svg class="wash-draw wash-draw-shaft" viewBox="0 0 220 70"><use href="img/fundo-desenhos.svg?v=4#draw-shaft"/></svg>
+        <svg class="wash-draw wash-draw-oring" viewBox="0 0 120 120"><use href="img/fundo-desenhos.svg?v=4#draw-oring"/></svg>
+        <svg class="wash-draw wash-draw-cartridge" viewBox="0 0 180 110"><use href="img/fundo-desenhos.svg?v=4#draw-cartridge"/></svg>
+        <svg class="wash-draw wash-draw-faces" viewBox="0 0 160 90"><use href="img/fundo-desenhos.svg?v=4#draw-faces"/></svg>
+        <svg class="wash-draw wash-draw-seal-b" viewBox="0 0 140 140"><use href="img/fundo-desenhos.svg?v=4#draw-seal"/></svg>
+        <svg class="wash-draw wash-draw-spring-b" viewBox="0 0 70 150"><use href="img/fundo-desenhos.svg?v=4#draw-spring"/></svg>
+      </div>
       <section class="about" id="sobre" aria-labelledby="sobre-title">
         <div class="wrap about-in">
-          <header>
+          <div class="about-lead">
             <p class="kicker">Sobre nós</p>
-            <h2 id="sobre-title">A oficina de selos em Sumaré</h2>
-            <p>
-              A Anseal fabrica e recupera selos mecânicos. Quando a peça ainda
-              serve, ela volta recuperada. Quando não serve, fabricamos outra a
-              partir da amostra.
-            </p>
+            <div class="about-top">
+              <header>
+                <h2 id="sobre-title">A oficina de selos em Sumaré</h2>
+                <p>
+                  A Anseal Selos Mecânicos fica em Sumaré. Experiência e seriedade
+                  a serviço da indústria.
+                </p>
+              </header>
+            </div>
+          </div>
+          <div class="about-band">
+            <div class="about-side">
+              <div class="about-years">
+                <span class="about-years-num">12</span>
+                <b>anos de atuação</b>
+              </div>
+              <div class="about-story">
+                <b>A empresa</b>
+                <p>
+                  A Anseal Selos Mecânicos é a oficina de selos em Sumaré.
+                  Experiência e seriedade a serviço da indústria, com fabricação
+                  e recuperação de selos mecânicos.
+                </p>
+                <b>Dedicação aos clientes</b>
+                <p>
+                  Cada pedido começa pelo que o cliente tem em mãos. A oficina vê
+                  a peça, combina o serviço e devolve o selo pronto para montar.
+                </p>
+              </div>
+            </div>
+            <div class="about-map-wrap">
+              <a class="about-place" href="#visita">
+                <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+                <b>Onde atendemos</b>
+              </a>
+              <img
+                class="about-map"
+                src="img/brasil-sp.svg?v=1"
+                alt="Mapa do Brasil com o estado de São Paulo em destaque"
+                width="220"
+                height="194"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="services" id="servicos" aria-labelledby="servicos-title">
+        <div class="wrap">
+          <header class="plain-head">
+            <p class="kicker">Serviços</p>
+            <h2 id="servicos-title">O que a oficina faz</h2>
+            <p>Escolha o serviço. O formulário mostra primeiro o que ter em mãos.</p>
           </header>
-          <ul>
-            <li>
-              <b>O que entra na bancada</b>
-              <p>
-                Selos mecânicos, bombas, uniões rotativas, redutores e
-                equipamentos auxiliares.
-              </p>
-            </li>
-            <li>
-              <b>Como o serviço é escolhido</b>
-              <p>
-                A face inteira e o metal liso se recuperam. A face quebrada ou o
-                metal comido viram amostra do selo novo.
-              </p>
-            </li>
-            <li>
-              <b>Onde estamos</b>
-              <p>Rua João de Couto Neto, 865, Jd. Nova Terra, Sumaré.</p>
+          <div class="service-picks">
+            <button type="button" data-pick="selos" aria-pressed="false" aria-controls="pedido-servico">
+              <span class="service-icon" aria-hidden="true">
+                <img src="img/servicos/selo.jpg" alt="" width="960" height="960" />
+              </span>
+              <b>Fabricação e reparação de selos</b>
+              <span>Selo novo a partir da peça, do desenho ou das medidas. Reparo quando as faces ainda servem.</span>
+              <em>Fazer Orçamento</em>
+            </button>
+            <button type="button" data-pick="reatores" aria-pressed="false" aria-controls="pedido-servico">
+              <span class="service-icon is-reactor" aria-hidden="true">
+                <img src="img/servicos/reator.jpg" alt="" width="667" height="959" />
+              </span>
+              <b>Reatores</b>
+              <span>Selo do agitador. A oficina precisa do eixo, da pressão ou do vácuo e do produto.</span>
+              <em>Fazer Orçamento</em>
+            </button>
+            <button type="button" data-pick="bombas" aria-pressed="false" aria-controls="pedido-servico">
+              <span class="service-icon is-pump" aria-hidden="true">
+                <img src="img/servicos/bomba.jpg" alt="" width="960" height="720" />
+              </span>
+              <b>Reformas em bomba</b>
+              <span>A bomba é aberta, o selo e o rotor são vistos, e o conjunto volta a trabalhar.</span>
+              <em>Fazer Orçamento</em>
+            </button>
+            <button type="button" data-pick="termossifao" aria-pressed="false" aria-controls="pedido-servico">
+              <span class="service-icon is-drawing" aria-hidden="true">
+                <svg viewBox="78 8 150 148">
+                  <rect x="118" y="18" width="70" height="86" rx="8" fill="#d7e6f2" stroke="#0c3320" stroke-width="3"/>
+                  <rect x="128" y="42" width="10" height="48" rx="2" fill="#7eb0d4"/>
+                  <rect x="136" y="58" width="42" height="8" rx="2" fill="#9ec4df"/>
+                  <path d="M153 28v70" stroke="#145c32" stroke-width="2" stroke-dasharray="3 3"/>
+                  <circle cx="153" cy="28" r="5" fill="#145c32"/>
+                  <path d="M136 104v18H92v18" fill="none" stroke="#145c32" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M170 104v18h44v18" fill="none" stroke="#0c3320" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                  <circle cx="153" cy="142" r="12" fill="none" stroke="#0c3320" stroke-width="3"/>
+                  <circle cx="153" cy="142" r="4.5" fill="#145c32"/>
+                  <text x="196" y="52" fill="#145c32" font-family="Manrope, sans-serif" font-size="13" font-weight="700">vaso</text>
+                  <text x="86" y="132" fill="#0c3320" font-family="Manrope, sans-serif" font-size="13" font-weight="700">selo</text>
+                </svg>
+              </span>
+              <b>Fabricação de termossifão</b>
+              <span>O vaso que faz o fluido circular e resfriar o selo, sem bomba auxiliar.</span>
+              <em>Fazer Orçamento</em>
+            </button>
+            <button type="button" data-pick="unioes" aria-pressed="false" aria-controls="pedido-servico">
+              <span class="service-icon is-contain" aria-hidden="true">
+                <img src="img/servicos/uniao.png?v=1" alt="" width="960" height="557" />
+              </span>
+              <b>Reforma em uniões</b>
+              <span>A união rotativa é reformada para o fluido, a pressão e a rotação em que ela trabalha.</span>
+              <em>Fazer Orçamento</em>
+            </button>
+          </div>
+          <div class="service-sheet" id="pedido-servico" hidden>
+            <div class="service-sheet-in">
+            <p class="service-lead" data-service-lead></p>
+            <aside class="sheet-prep prep-selos" data-prep="selos" hidden>
+              <h4>O que ter em mãos</h4>
+              <div class="prep-do">
+                <div>
+                  <b><span class="prep-emoji" aria-hidden="true">📷</span> Fotografe</b>
+                  <ul>
+                    <li>As duas faces do selo</li>
+                    <li>O metal em volta das faces</li>
+                    <li>A peça inteira</li>
+                  </ul>
+                </div>
+                <div>
+                  <b><span class="prep-emoji" aria-hidden="true">📝</span> Anote</b>
+                  <ul>
+                    <li>Marca e modelo da bomba</li>
+                    <li>Diâmetro do eixo</li>
+                    <li>Se vaza, está gasto ou quebrado</li>
+                  </ul>
+                  <a href="#serve">Como ver se o selo ainda dá para recuperar</a>
+                </div>
+              </div>
+              <p class="prep-next">Depois preencha o pedido. O que não souber, escreva “não sei”.</p>
+            </aside>
+            <aside class="sheet-prep prep-reatores" data-prep="reatores" hidden>
+              <h4>O que ter em mãos</h4>
+              <div class="prep-do">
+                <div>
+                  <b><span class="prep-emoji" aria-hidden="true">📷</span> Fotografe</b>
+                  <ul>
+                    <li>O selo no agitador</li>
+                    <li>A plaqueta do reator</li>
+                    <li>O ponto de vazamento</li>
+                  </ul>
+                </div>
+                <div>
+                  <b><span class="prep-emoji" aria-hidden="true">📝</span> Anote</b>
+                  <ul>
+                    <li>Posição e diâmetro do eixo</li>
+                    <li>Rotação e nome do produto</li>
+                    <li>Pressão, ou se trabalha em vácuo</li>
+                  </ul>
+                </div>
+              </div>
+              <p class="prep-next">Depois preencha o pedido. O que não souber, escreva “não sei”.</p>
+            </aside>
+            <aside class="sheet-prep prep-bombas" data-prep="bombas" hidden>
+              <h4>O que ter em mãos</h4>
+              <div class="prep-do">
+                <div>
+                  <b><span class="prep-emoji" aria-hidden="true">📷</span> Fotografe</b>
+                  <ul>
+                    <li>A bomba inteira</li>
+                    <li>A plaqueta com marca e modelo</li>
+                    <li>Onde está vazando</li>
+                  </ul>
+                </div>
+                <div>
+                  <b><span class="prep-emoji" aria-hidden="true">📝</span> Anote</b>
+                  <ul>
+                    <li>Marca e modelo</li>
+                    <li>Fluido que a bomba movimenta</li>
+                    <li>Se ela pode sair da planta</li>
+                  </ul>
+                </div>
+              </div>
+              <p class="prep-next">Depois preencha o pedido. O que não souber, escreva “não sei”.</p>
+            </aside>
+            <aside class="sheet-prep prep-unioes" data-prep="unioes" hidden>
+              <h4>O que ter em mãos</h4>
+              <div class="prep-do">
+                <div>
+                  <b><span class="prep-emoji" aria-hidden="true">📷</span> Fotografe</b>
+                  <ul>
+                    <li>A união rotativa inteira</li>
+                    <li>A plaqueta, se existir</li>
+                    <li>O vazamento ou o ponto travado</li>
+                  </ul>
+                </div>
+                <div>
+                  <b><span class="prep-emoji" aria-hidden="true">📝</span> Anote</b>
+                  <ul>
+                    <li>Fluido que passa pela união</li>
+                    <li>Pressão e temperatura</li>
+                    <li>Rotação de trabalho</li>
+                  </ul>
+                </div>
+              </div>
+              <p class="prep-next">Depois preencha o pedido. O que não souber, escreva “não sei”.</p>
+            </aside>
+            <aside class="sheet-prep prep-termo" data-prep="termossifao" hidden>
+              <h4>O que ter em mãos</h4>
+              <div class="prep-do">
+                <div>
+                  <b><span class="prep-emoji" aria-hidden="true">📷</span> Fotografe</b>
+                  <ul>
+                    <li>O vaso, se o sistema já existe</li>
+                    <li>A ligação do vaso até o selo</li>
+                    <li>A plaqueta do equipamento</li>
+                  </ul>
+                </div>
+                <div>
+                  <b><span class="prep-emoji" aria-hidden="true">📝</span> Anote</b>
+                  <ul>
+                    <li>Se o sistema é novo ou já existe</li>
+                    <li>Plano de selagem e volume do vaso</li>
+                    <li>Fluido, pressão e temperatura</li>
+                  </ul>
+                </div>
+              </div>
+              <p class="prep-next">Depois preencha o pedido. O que não souber, escreva “não sei”.</p>
+            </aside>
+            <form class="form" id="pedido-servico-form" novalidate>
+              <label>
+                <span>Nome</span>
+                <input name="nome" type="text" autocomplete="name" maxlength="80" placeholder="Seu nome" />
+                <small data-error-for="nome"></small>
+              </label>
+              <label>
+                <span>Telefone</span>
+                <input name="telefone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(19) 99999-9999" />
+                <small data-error-for="telefone"></small>
+              </label>
+              <label class="form-wide">
+                <span>E-mail <i>opcional</i></span>
+                <input name="email" type="email" autocomplete="email" maxlength="120" placeholder="se tiver" />
+                <small data-error-for="email"></small>
+              </label>
+
+              <div class="service-fields" data-fields="selos" hidden>
+                <p class="form-group">O selo</p>
+                <label class="form-wide">
+                  <span>O que você precisa</span>
+                  <select name="pedido">
+                    <option value="">Selecione</option>
+                    <option value="fabricar">Fabricar um selo novo</option>
+                    <option value="reparar">Reparar o selo</option>
+                    <option value="nao-sei">Ainda não sei</option>
+                  </select>
+                  <small data-error-for="pedido"></small>
+                </label>
+                <label class="form-wide">
+                  <span>Marca e modelo da bomba</span>
+                  <input name="equipamento" type="text" maxlength="120" placeholder="Ex.: KSB Meganorm, ou escreva não sei" />
+                  <small data-error-for="equipamento"></small>
+                </label>
+                <label>
+                  <span>Diâmetro do eixo <i>opcional</i></span>
+                  <input name="eixo" type="text" maxlength="40" placeholder="Ex.: 35 mm" />
+                </label>
+                <label>
+                  <span>Quantidade <i>opcional</i></span>
+                  <input name="quantidade" type="number" min="1" inputmode="numeric" placeholder="1" />
+                  <small data-error-for="quantidade"></small>
+                </label>
+                <label>
+                  <span>Fluido <i>opcional</i></span>
+                  <input name="fluido" type="text" maxlength="80" placeholder="Ex.: água, óleo, o nome do produto" />
+                </label>
+                <label>
+                  <span>Temperatura <i>opcional</i></span>
+                  <input name="temperatura" type="text" maxlength="40" placeholder="Ex.: 80 °C" />
+                </label>
+                <label>
+                  <span>Pressão <i>opcional</i></span>
+                  <input name="pressao" type="text" maxlength="40" placeholder="Ex.: 6 bar" />
+                </label>
+                <label>
+                  <span>O que a peça apresenta</span>
+                  <select name="sintoma">
+                    <option value="">Selecione</option>
+                    <option value="vaza">Está vazando</option>
+                    <option value="desgaste">Faces gastas</option>
+                    <option value="quebra">Peça quebrada ou incompleta</option>
+                    <option value="nao-sei">Ainda não sei</option>
+                  </select>
+                  <small data-error-for="sintoma"></small>
+                </label>
+                <label class="form-wide">
+                  <span>O que você tem em mãos <i>opcional</i></span>
+                  <select name="referencia">
+                    <option value="">Selecione</option>
+                    <option value="peca">Tenho a peça</option>
+                    <option value="desenho">Tenho desenho</option>
+                    <option value="medidas">Só tenho medidas</option>
+                    <option value="nao">Ainda não tenho</option>
+                  </select>
+                </label>
+              </div>
+
+              <div class="service-fields" data-fields="reatores" hidden>
+                <p class="form-group">O reator</p>
+                <label class="form-wide">
+                  <span>Fabricante e modelo do reator ou do agitador</span>
+                  <input name="equipamento" type="text" maxlength="120" placeholder="Ou escreva não sei" />
+                  <small data-error-for="equipamento"></small>
+                </label>
+                <label>
+                  <span>Posição do eixo <i>opcional</i></span>
+                  <select name="posicao">
+                    <option value="">Selecione</option>
+                    <option value="vertical">Vertical</option>
+                    <option value="horizontal">Horizontal</option>
+                    <option value="nao-sei">Não sei</option>
+                  </select>
+                </label>
+                <label>
+                  <span>Diâmetro do eixo <i>opcional</i></span>
+                  <input name="eixo" type="text" maxlength="40" placeholder="Ex.: 50 mm" />
+                </label>
+                <label>
+                  <span>Rotação <i>opcional</i></span>
+                  <input name="rotacao" type="text" maxlength="40" placeholder="Ex.: 90 rpm" />
+                </label>
+                <label>
+                  <span>Produto no reator <i>opcional</i></span>
+                  <input name="fluido" type="text" maxlength="80" placeholder="Nome do produto" />
+                </label>
+                <label>
+                  <span>Pressão ou vácuo <i>opcional</i></span>
+                  <input name="pressao" type="text" maxlength="60" placeholder="Ex.: 3 bar, ou trabalha em vácuo" />
+                </label>
+                <label>
+                  <span>Temperatura <i>opcional</i></span>
+                  <input name="temperatura" type="text" maxlength="40" placeholder="Ex.: 120 °C" />
+                </label>
+                <label class="form-wide">
+                  <span>Selagem atual <i>opcional</i></span>
+                  <select name="selagem">
+                    <option value="">Selecione</option>
+                    <option value="selo">Selo mecânico</option>
+                    <option value="gaxeta">Gaxeta</option>
+                    <option value="nao-sei">Não sei</option>
+                  </select>
+                </label>
+                <label class="form-wide">
+                  <span>O que está acontecendo</span>
+                  <select name="sintoma">
+                    <option value="">Selecione</option>
+                    <option value="vaza">Está vazando</option>
+                    <option value="desgaste">Selo gasto</option>
+                    <option value="quebra">Peça quebrada</option>
+                    <option value="troca">Quero trocar a gaxeta por selo</option>
+                    <option value="nao-sei">Ainda não sei</option>
+                  </select>
+                  <small data-error-for="sintoma"></small>
+                </label>
+              </div>
+
+              <div class="service-fields" data-fields="bombas" hidden>
+                <p class="form-group">A bomba</p>
+                <label class="form-wide">
+                  <span>Marca e modelo da bomba</span>
+                  <input name="equipamento" type="text" maxlength="120" placeholder="Ou escreva não sei" />
+                  <small data-error-for="equipamento"></small>
+                </label>
+                <label>
+                  <span>Fluido <i>opcional</i></span>
+                  <input name="fluido" type="text" maxlength="80" placeholder="Ex.: água, óleo" />
+                </label>
+                <label>
+                  <span>Onde a bomba está <i>opcional</i></span>
+                  <select name="local">
+                    <option value="">Selecione</option>
+                    <option value="planta">Continua na planta</option>
+                    <option value="oficina">Pode ir à oficina</option>
+                    <option value="nao-sei">Ainda não sei</option>
+                  </select>
+                </label>
+                <label class="form-wide">
+                  <span>O que a bomba apresenta</span>
+                  <select name="sintoma">
+                    <option value="">Selecione</option>
+                    <option value="vaza">Está vazando</option>
+                    <option value="ruido">Faz ruído</option>
+                    <option value="vibra">Vibra</option>
+                    <option value="vazao">Perdeu vazão</option>
+                    <option value="preventivo">Manutenção preventiva</option>
+                    <option value="nao-sei">Ainda não sei</option>
+                  </select>
+                  <small data-error-for="sintoma"></small>
+                </label>
+              </div>
+
+              <div class="service-fields" data-fields="unioes" hidden>
+                <p class="form-group">A união</p>
+                <label class="form-wide">
+                  <span>Marca e modelo da união</span>
+                  <input name="equipamento" type="text" maxlength="120" placeholder="Ou escreva não sei" />
+                  <small data-error-for="equipamento"></small>
+                </label>
+                <label>
+                  <span>Fluido que passa <i>opcional</i></span>
+                  <input name="fluido" type="text" maxlength="80" placeholder="Ex.: vapor, água, óleo" />
+                </label>
+                <label>
+                  <span>Quantidade <i>opcional</i></span>
+                  <input name="quantidade" type="number" min="1" inputmode="numeric" placeholder="1" />
+                  <small data-error-for="quantidade"></small>
+                </label>
+                <label>
+                  <span>Pressão <i>opcional</i></span>
+                  <input name="pressao" type="text" maxlength="40" placeholder="Ex.: 8 bar" />
+                </label>
+                <label>
+                  <span>Temperatura <i>opcional</i></span>
+                  <input name="temperatura" type="text" maxlength="40" placeholder="Ex.: 150 °C" />
+                </label>
+                <label>
+                  <span>Rotação <i>opcional</i></span>
+                  <input name="rotacao" type="text" maxlength="40" placeholder="Ex.: 300 rpm" />
+                </label>
+                <label>
+                  <span>O que a união apresenta</span>
+                  <select name="sintoma">
+                    <option value="">Selecione</option>
+                    <option value="vaza">Está vazando</option>
+                    <option value="trava">Está travando</option>
+                    <option value="desgaste">Está gasta</option>
+                    <option value="preventivo">Reforma preventiva</option>
+                    <option value="nao-sei">Ainda não sei</option>
+                  </select>
+                  <small data-error-for="sintoma"></small>
+                </label>
+              </div>
+
+              <div class="service-fields" data-fields="termossifao" hidden>
+                <p class="form-group">O termossifão</p>
+                <label class="form-wide">
+                  <span>É um sistema novo ou já existe?</span>
+                  <select name="situacao">
+                    <option value="">Selecione</option>
+                    <option value="novo">Sistema novo</option>
+                    <option value="troca">Trocar o que já existe</option>
+                    <option value="nao-sei">Ainda não sei</option>
+                  </select>
+                  <small data-error-for="situacao"></small>
+                </label>
+                <label>
+                  <span>Plano de selagem <i>opcional</i></span>
+                  <select name="plano">
+                    <option value="">Selecione</option>
+                    <option value="52">Plano 52</option>
+                    <option value="53a">Plano 53A</option>
+                    <option value="nao-sei">Não sei</option>
+                  </select>
+                </label>
+                <label>
+                  <span>Volume do vaso <i>opcional</i></span>
+                  <input name="volume" type="text" maxlength="40" placeholder="Ex.: 12 litros" />
+                </label>
+                <label>
+                  <span>Fluido de selagem <i>opcional</i></span>
+                  <input name="fluido" type="text" maxlength="80" placeholder="Ex.: água, óleo" />
+                </label>
+                <label>
+                  <span>Pressão <i>opcional</i></span>
+                  <input name="pressao" type="text" maxlength="40" placeholder="Ex.: 4 bar" />
+                </label>
+                <label>
+                  <span>Temperatura <i>opcional</i></span>
+                  <input name="temperatura" type="text" maxlength="40" placeholder="Ex.: 90 °C" />
+                </label>
+                <label>
+                  <span>Material <i>opcional</i></span>
+                  <select name="material">
+                    <option value="">Selecione</option>
+                    <option value="inox">Aço inox</option>
+                    <option value="carbono">Aço carbono</option>
+                    <option value="nao-sei">A oficina indica</option>
+                  </select>
+                </label>
+              </div>
+
+              <label class="form-wide">
+                <span>Observação <i>opcional</i></span>
+                <textarea name="mensagem" rows="3" maxlength="500" placeholder="Algo que a oficina precise saber além dos campos acima."></textarea>
+              </label>
+              <div class="form-actions">
+                <button class="btn" type="submit">Enviar pelo WhatsApp</button>
+                <button class="text-btn" type="button" data-close-service>Fechar</button>
+              </div>
+              <p class="form-status" data-service-status role="status"></p>
+            </form>
+            <div class="sent" data-service-success hidden>
+              <h2>Mensagem pronta.</h2>
+              <p>O WhatsApp deve ter aberto com o texto. Se o navegador bloqueou a janela, use o link abaixo.</p>
+              <a class="btn" data-service-fallback href="https://wa.me/5519997458987" target="_blank" rel="noopener noreferrer">Abrir WhatsApp</a>
+            </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="pay-band" id="pagamento" aria-labelledby="pagamento-title">
+        <div class="wrap">
+          <ul class="about-facts">
+            <li class="about-note">
+              <b id="pagamento-title">Formas de pagamento</b>
+              <ul class="about-pays">
+                <li>
+                  <img src="img/icones/pix.png" alt="" width="953" height="952" />
+                  <span>PIX</span>
+                </li>
+                <li class="about-cards">
+                  <span class="about-card-logos">
+                    <img src="img/icones/visa.png" alt="Visa" width="688" height="228" />
+                    <img
+                      src="img/icones/mastercard.png"
+                      alt="Mastercard"
+                      width="388"
+                      height="239"
+                    />
+                  </span>
+                  <span>Cartões de crédito</span>
+                </li>
+                <li>
+                  <img src="img/icones/boleto.png" alt="" width="524" height="423" />
+                  <span>Boleto</span>
+                </li>
+              </ul>
+              <div class="about-warranty">
+                <b>Garantia</b>
+                <img
+                  src="img/icones/garantia-90.png"
+                  alt="Selo de garantia de 90 dias"
+                  width="533"
+                  height="532"
+                />
+              </div>
             </li>
           </ul>
         </div>
@@ -322,6 +850,7 @@
           </ol>
         </div>
       </section>
+      </div>
 
       <section class="order quote" id="contato" aria-labelledby="contato-title">
         <div class="wrap">
@@ -533,31 +1062,12 @@
           <article class="verdict-yes">
             <header>
               <span class="verdict-mark" aria-hidden="true">
-                <svg viewBox="0 0 64 64">
-                  <circle
-                    cx="32"
-                    cy="32"
-                    r="22"
-                    fill="none"
-                    stroke="#0c3320"
-                    stroke-width="2.6"
-                  />
-                  <circle
-                    cx="32"
-                    cy="32"
-                    r="10"
-                    fill="none"
-                    stroke="#0c3320"
-                    stroke-width="2.4"
-                  />
-                  <path
-                    d="M16 27c7 3 12 2 16-2M17 39c8-2 13-1 18 3"
-                    fill="none"
-                    stroke="#145c32"
-                    stroke-width="1.7"
-                    stroke-linecap="round"
-                  />
-                </svg>
+                <img
+                  src="img/serve/joinha-cima.png?v=2"
+                  alt=""
+                  width="181"
+                  height="217"
+                />
               </span>
               <div>
                 <h3>Dá para recuperar</h3>
@@ -568,31 +1078,12 @@
             </header>
             <ul>
               <li>
-                <svg viewBox="0 0 64 64" aria-hidden="true">
-                  <circle
-                    cx="32"
-                    cy="32"
-                    r="20"
-                    fill="none"
-                    stroke="#0c3320"
-                    stroke-width="2.6"
-                  />
-                  <circle
-                    cx="32"
-                    cy="32"
-                    r="8"
-                    fill="none"
-                    stroke="#0c3320"
-                    stroke-width="2.2"
-                  />
-                  <path
-                    d="M18 28c6 2 10 2 14-1"
-                    fill="none"
-                    stroke="#145c32"
-                    stroke-width="1.8"
-                    stroke-linecap="round"
-                  />
-                </svg>
+                <img
+                  src="img/serve/face.jpg?v=2"
+                  alt="Face de carbono riscada, com o anel fechado"
+                  width="480"
+                  height="480"
+                />
                 <div>
                   <b>A face está riscada ou fosca, e o anel continua fechado</b>
                   <p>
@@ -602,33 +1093,12 @@
                 </div>
               </li>
               <li>
-                <svg viewBox="0 0 64 64" aria-hidden="true">
-                  <ellipse
-                    cx="22"
-                    cy="32"
-                    rx="11"
-                    ry="16"
-                    fill="none"
-                    stroke="#0c3320"
-                    stroke-width="2.6"
-                  />
-                  <path
-                    d="M22 16.5v6"
-                    stroke="#145c32"
-                    stroke-width="2.2"
-                    stroke-linecap="round"
-                  />
-                  <rect
-                    x="40"
-                    y="18"
-                    width="10"
-                    height="28"
-                    rx="2"
-                    fill="none"
-                    stroke="#145c32"
-                    stroke-width="2.4"
-                  />
-                </svg>
+                <img
+                  src="img/serve/borracha.jpg?v=3"
+                  alt="Anel de borracha do selo com área danificada"
+                  width="480"
+                  height="480"
+                />
                 <div>
                   <b
                     >A borracha está dura ou rachada, e o metal em volta está
@@ -640,33 +1110,12 @@
                 </div>
               </li>
               <li>
-                <svg viewBox="0 0 64 64" aria-hidden="true">
-                  <circle
-                    cx="14"
-                    cy="32"
-                    r="8"
-                    fill="none"
-                    stroke="#145c32"
-                    stroke-width="2.4"
-                  />
-                  <path
-                    d="M28 20c5 5 5 7 0 12s-5 7 0 12"
-                    fill="none"
-                    stroke="#0c3320"
-                    stroke-width="2.3"
-                    stroke-linecap="round"
-                  />
-                  <rect
-                    x="44"
-                    y="22"
-                    width="9"
-                    height="20"
-                    rx="2"
-                    fill="none"
-                    stroke="#145c32"
-                    stroke-width="2.3"
-                  />
-                </svg>
+                <img
+                  src="img/serve/conjunto.jpg?v=1"
+                  alt="Selo completo, com face, mola e partes de metal"
+                  width="480"
+                  height="480"
+                />
                 <div>
                   <b>As duas faces, a mola e a luva estão na peça</b>
                   <p>
@@ -680,37 +1129,12 @@
           <article class="verdict-no">
             <header>
               <span class="verdict-mark" aria-hidden="true">
-                <svg viewBox="0 0 64 64">
-                  <path
-                    d="M32 10a22 22 0 1 1-19 11"
-                    fill="none"
-                    stroke="#0c3320"
-                    stroke-width="2.6"
-                    stroke-linecap="round"
-                  />
-                  <path
-                    d="M13 22l8 3 2-7 6 4"
-                    fill="none"
-                    stroke="#8d2d2d"
-                    stroke-width="2.3"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  />
-                  <circle
-                    cx="34"
-                    cy="34"
-                    r="9"
-                    fill="none"
-                    stroke="#0c3320"
-                    stroke-width="2.2"
-                  />
-                  <path
-                    d="M40 20l7 9"
-                    stroke="#8d2d2d"
-                    stroke-width="2.2"
-                    stroke-linecap="round"
-                  />
-                </svg>
+                <img
+                  src="img/serve/joinha-baixo.png?v=2"
+                  alt=""
+                  width="180"
+                  height="217"
+                />
               </span>
               <div>
                 <h3>Irrecuperável</h3>
@@ -721,62 +1145,24 @@
             </header>
             <ul>
               <li>
-                <svg viewBox="0 0 64 64" aria-hidden="true">
-                  <path
-                    d="M32 12a20 20 0 1 1-17 9"
-                    fill="none"
-                    stroke="#0c3320"
-                    stroke-width="2.6"
-                    stroke-linecap="round"
-                  />
-                  <path
-                    d="M16 22l7 3 2-6 5 3"
-                    fill="none"
-                    stroke="#8d2d2d"
-                    stroke-width="2.2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  />
-                  <circle
-                    cx="34"
-                    cy="36"
-                    r="7"
-                    fill="none"
-                    stroke="#0c3320"
-                    stroke-width="2.2"
-                  />
-                </svg>
+                <img
+                  src="img/serve/face-carbono.jpg?v=2"
+                  alt="Anel do selo trincado e lascado na borda"
+                  width="480"
+                  height="480"
+                />
                 <div>
                   <b>A face está trincada, lascada ou esfarelando</b>
                   <p>O anel não fecha. Não há plano para lapidar.</p>
                 </div>
               </li>
               <li>
-                <svg viewBox="0 0 64 64" aria-hidden="true">
-                  <rect
-                    x="16"
-                    y="12"
-                    width="32"
-                    height="40"
-                    rx="3"
-                    fill="none"
-                    stroke="#0c3320"
-                    stroke-width="2.6"
-                  />
-                  <path
-                    d="M16 33h32"
-                    stroke="#8d2d2d"
-                    stroke-width="2.8"
-                    stroke-linecap="round"
-                  />
-                  <path
-                    d="M22 33c3 6 7 8 10 8s7-2 10-8"
-                    fill="none"
-                    stroke="#8d2d2d"
-                    stroke-width="1.8"
-                    stroke-linecap="round"
-                  />
-                </svg>
+                <img
+                  src="img/serve/luva-sulco.jpg?v=2"
+                  alt="Eixo com sulcos de desgaste"
+                  width="480"
+                  height="480"
+                />
                 <div>
                   <b
                     >A luva ou o alojamento tem furo, sulco fundo ou o furo
@@ -788,29 +1174,12 @@
                 </div>
               </li>
               <li>
-                <svg viewBox="0 0 64 64" aria-hidden="true">
-                  <circle
-                    cx="22"
-                    cy="32"
-                    r="13"
-                    fill="none"
-                    stroke="#8d2d2d"
-                    stroke-width="2.4"
-                    stroke-dasharray="3.5 4"
-                  />
-                  <path
-                    d="M42 20h12M48 20v26"
-                    stroke="#0c3320"
-                    stroke-width="2.5"
-                    stroke-linecap="round"
-                  />
-                  <path
-                    d="M42 38h9"
-                    stroke="#8d2d2d"
-                    stroke-width="2.3"
-                    stroke-linecap="round"
-                  />
-                </svg>
+                <img
+                  src="img/serve/luva-comida.jpg?v=2"
+                  alt="Metal da luva comido e corroído"
+                  width="480"
+                  height="480"
+                />
                 <div>
                   <b>Falta face ou a luva está comida</b>
                   <p>
@@ -822,6 +1191,11 @@
             </ul>
           </article>
         </div>
+        <p class="verdict-credit">
+          Conjunto: Miya.m, Wikimedia Commons, CC BY-SA. Faces e anel: Donald
+          Huebler, NASA, domínio público. Borracha: Paul Riedel, NASA, domínio
+          público. Desgaste do eixo: Jean-Jacques Milan, domínio público.
+        </p>
       </section>
 
       <section
@@ -873,14 +1247,15 @@
         <div class="site-foot-brand">
           <img src="img/logo-anseal.svg?v=2" alt="Anseal Selos Mecânicos" />
           <p>
-            Fabricação e recuperação de selos mecânicos e equipamentos
-            auxiliares. Manutenção de bombas, uniões rotativas e redutores.
+            Fabricação e reparação de selos. Reatores, reformas em bomba,
+            reforma em uniões e fabricação de termossifão.
           </p>
         </div>
         <div class="site-foot-col">
           <p class="site-foot-label">Na página</p>
           <nav class="site-foot-nav" aria-label="No rodapé">
             <a href="#sobre">Sobre nós</a>
+            <a href="#servicos">Serviços</a>
             <a href="#routes">A oficina</a>
             <a href="#contato">Pedido</a>
             <a href="#visita">Endereço</a>
@@ -915,6 +1290,6 @@
       rel="noopener noreferrer"
       >WhatsApp</a
     >
-    <script src="js/main.js?v=56"></script>
+    <script src="js/main.js?v=67"></script>
   </body>
 </html>
