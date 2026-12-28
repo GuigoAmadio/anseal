@@ -4,7 +4,7 @@
   const nav = document.querySelector("[data-nav]");
   const progress = document.querySelector("[data-progress]");
   const year = document.querySelector("[data-year]");
-  const WHATSAPP = "5519997458987";
+  const WHATSAPP = "5519994394391";
 
   if (year) year.textContent = String(new Date().getFullYear());
 
